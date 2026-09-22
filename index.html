@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>個人報名</title>
+
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>個人報名 Individual Registration</h1>
+
+    <form>
+      <!-- 基本資料 -->
+      <section>
+        <h2>基本資料 / Basic Information</h2>
+
+        <p>
+          <label for="full_name"
+            >姓名 / Name<span class="required">*</span></label
+          >
+          <input
+            type="text"
+            id="full_name"
+            name="full_name"
+            placeholder="請輸入姓名"
+            maxlength="20"
+            required
+          />
+        </p>
+
+        <p>
+          性別 / Gender
+          <input type="radio" id="gender_male" name="gender" value="male" />
+          <label for="gender_male">男 / male</label>
+          <input type="radio" id="gender_female" name="gender" value="female" />
+          <label for="gender_female">女 / female</label>
+        </p>
+
+        <p>
+          國籍 / Nationality
+          <input
+            type="radio"
+            id="nationality_roc"
+            name="nationality"
+            value="roc"
+            checked
+          />
+          <label for="nationality_roc">本國國籍 / ROC Citizens</label>
+
+          <input
+            type="radio"
+            id="nationality_foreign"
+            name="nationality"
+            value="foreign"
+          />
+          <label for="nationality_foreign">外國國籍 / Non-Citizens</label>
+        </p>
+
+        <p>
+          <label for="id_number"
+            >身份證號 / ID Number<span class="required">*</span></label
+          >
+          <input
+            type="text"
+            id="id_number"
+            name="id_number"
+            placeholder="身分證號或護照號碼"
+            pattern="[A-Za-z][12][0-9]{8}"
+            minlength="10"
+            maxlength="10"
+            autocomplete="off"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="birth_year">出生日期 / Date Of Birth</label>
+          <select id="birth_year" name="birth_year">
+            <option value="">年 Year</option>
+            <option value="2026">2026</option>
+            <option value="2027">2027</option>
+          </select>
+
+          <label for="birth_month">月</label>
+          <select id="birth_month" name="birth_month">
+            <option value="">月 Month</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+          </select>
+
+          <label for="birth_day">日</label>
+          <select id="birth_day" name="birth_day">
+            <option value="">日 Day</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+            <option value="25">25</option>
+            <option value="26">26</option>
+            <option value="27">27</option>
+            <option value="28">28</option>
+            <option value="29">29</option>
+            <option value="30">30</option>
+            <option value="31">31</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="email"
+            >電子信箱 / Email<span class="required">*</span></label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@mail.com"
+            required
+          />
+        </p>
+
+        <div class="form-row">
+          聯絡電話 / Contact Number
+          <div class="field-group">
+            <label for="mobile">手機 / Mobile</label>
+            <input
+              type="tel"
+              id="mobile"
+              name="mobile"
+              placeholder="0922053012"
+              pattern="09[0-9]{8}"
+              minlength="10"
+              maxlength="10"
+            />
+          </div>
+          <div class="field-group">
+            <label for="home_phone">住家 / Home</label>
+            <input
+              type="tel"
+              id="home_phone"
+              name="home_phone"
+              placeholder="0225855659"
+              pattern="0[2-9][0-9]{7,8}"
+            />
+          </div>
+          <div class="field-group">
+            <label for="office_phone">公司 / Office</label>
+            <input type="tel" id="office_phone" name="office_phone" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          通訊地址 / Mailing Address
+          <div class="field-group">
+            <label for="city">縣市</label>
+            <select id="city" name="city">
+              <option value="">請選擇縣市別 County/City</option>
+              <option value="taipei">台北市</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="township">鄉鎮區</label>
+            <select id="township" name="township">
+              <option value="">請選擇鄉鎮區別 Township</option>
+              <option value="zhongshan">中山區</option>
+              <option value="daan">大安區</option>
+              <option value="xinyi">信義區</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <input
+              type="text"
+              id="zip_code"
+              name="zip_code"
+              placeholder="郵遞區號"
+              pattern="[0-9]{3}"
+              minlength="3"
+              maxlength="3"
+            />
+          </div>
+          <div class="field-group">
+            <input
+              type="text"
+              id="address_detail"
+              name="address_detail"
+              maxlength="100"
+              placeholder="例如：昌吉街55號2樓206室"
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          緊急聯絡人
+          <div class="field-group">
+            <label for="emergency_name">姓名 / Name</label>
+            <input type="text" id="emergency_name" name="emergency_name" />
+          </div>
+          <div class="field-group">
+            <label for="emergency_relationship">關係 / Relationship</label>
+            <input
+              type="text"
+              id="emergency_relationship"
+              name="emergency_relationship"
+            />
+          </div>
+          <div class="field-group">
+            <label for="emergency_phone">電話 / Phone</label>
+            <input type="tel" id="emergency_phone" name="emergency_phone" />
+          </div>
+        </div>
+      </section>
+
+      <!-- 競賽項目 -->
+      <section>
+        <h2>競賽項目資料 / Race Category Information</h2>
+
+        <p>
+          <input type="checkbox" id="race_9km" name="race_9km" value="9km" />
+          <label for="race_9km">9KM（NTD 800）</label>
+
+          <!-- <label for="shirt_size_9km">衣服尺寸</label> -->
+          <select id="shirt_size_9km" name="shirt_size_9km">
+            <option>請選擇衣服尺寸</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+        </p>
+
+        <p>
+          <input type="checkbox" id="race_3km" name="race_3km" value="3km" />
+          <label for="race_3km">3KM（NTD 650）</label>
+
+          <!-- <label for="shirt_size_3km">衣服尺寸</label> -->
+          <select id="shirt_size_3km" name="shirt_size_3km">
+            <option>請選擇衣服尺寸</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+        </p>
+      </section>
+
+      <!-- 報到方式 -->
+      <section>
+        <h2>報到方式(二擇一) / Check-in Method</h2>
+
+        <p>
+          郵寄代理報到 / Postal delivery check-in
+          <span class="checkin-options">
+            <input type="radio" id="checkin_yes" name="checkin" value="yes" />
+            <label for="checkin_yes">是 / Y（需額外付費，限台灣本島）</label>
+
+            <input
+              type="radio"
+              id="checkin_no"
+              name="checkin"
+              value="no"
+              checked
+            />
+            <label for="checkin_no">否 / N</label>
+          </span>
+        </p>
+
+        <p>
+          <input
+            type="radio"
+            id="location_flower_expo"
+            name="location"
+            value="flower_expo"
+            checked
+          />
+
+          <label for="location_flower_expo"
+            >地點：花博爭豔館（臺北市中山區玉門街1號）</label
+          >
+
+          <span class="checkin-time">
+            時間：
+            <input
+              type="date"
+              id="checkin_start_date"
+              name="checkin_start_date"
+              value="2026-12-17"
+            />
+            ～
+            <input
+              type="date"
+              id="checkin_end_date"
+              name="checkin_end_date"
+              value="2026-12-18"
+            />
+          </span>
+        </p>
+      </section>
+
+      <!-- 其他 -->
+      <section>
+        <h2>其他 / Others</h2>
+
+        <p>
+          <label for="website">個人網站 / Website（選填）</label>
+          <input
+            type="url"
+            id="website"
+            name="website"
+            placeholder="https://"
+          />
+        </p>
+
+        <p>
+          <label for="note">備註 / Note</label>
+          <textarea
+            id="note"
+            name="note"
+            maxlength="200"
+            placeholder="如有特殊需求請於此說明"
+          ></textarea>
+        </p>
+
+        <p>
+          <label for="photo">上傳證件照 / Upload Photo</label>
+          <input type="file" id="photo" name="photo" accept="image/*" />
+        </p>
+      </section>
+
+      <!-- 按鈕 -->
+      <p>
+        <input
+          type="submit"
+          id="submit_registration"
+          name="submit_registration"
+          value="送出報名"
+        />
+        <input
+          type="reset"
+          id="reset_form"
+          name="reset_form"
+          value="清除重填"
+        />
+      </p>
+    </form>
+  </body>
+</html>
