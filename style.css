@@ -1,0 +1,79 @@
+article.course-card {
+    margin:0 auto;
+    width: 340px;
+    border:1px solid #d1d5dc;
+}
+
+
+div.course-image img {
+    width:100%;
+}
+
+
+div.course-content{
+    width:80%;
+    margin: 0 auto;
+    padding-top: 24px;
+    padding-bottom: 32px;
+}
+
+
+div.course-price{
+    font-size: 30px;
+    margin-bottom: 16px;
+}
+
+
+.course-cart-btn{
+   width: 100%;
+   border: 1px solid #ff133e;
+   font-size: 18px;
+   background-color:#ff133e ;
+   color:white;
+   margin-bottom: 8px;
+}
+
+
+.course-buy-btn{
+    width: 100%;
+    border: 1px solid #ff133e;
+    font-size: 18px;
+    background-color:white ;
+    color:#ff133e;
+}
+
+
+.course-actions{
+    margin-bottom: 12px;
+}
+
+
+.course-features{
+    border-top: 1px solid black;
+    padding-top: 12px;
+}
+
+
+div.course-features-title{
+    margin-bottom: 16px;
+}
+
+
+.course-features-list > li{
+   margin:12px 0px;
+   margin-left: 18px;
+   list-style-type: circle;
+}
+
+
+div.enterprise-plan{
+    border-top: 1px solid black;
+    padding:16px;
+}
+
+
+div.enterprise-plan > a {
+    color: #4b5db9;
+    text-decoration: underline;
+}
+
