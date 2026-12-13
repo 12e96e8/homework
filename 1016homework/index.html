@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKYGO首頁練習</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container topbar">
+        <a href="#" class="logo">SKYGO</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav">
+          <a href="#booking">準備出發</a>
+          <a href="#booking">航班搜尋</a>
+          <a href="#activities">旅遊優惠</a>
+          <a href="#news">最新消息</a>
+        </nav>
+
+        <div class="tools">
+          <a href="#booking">⌕ 航班搜尋</a>
+          <a href="#">♙ 登入/註冊</a>
+          <a href="#">◎ 中文</a>
+          <a href="#">TWD</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="banner">
+        <img src="ad.png" />
+      </section>
+
+      <!-- 訂票區 -->
+      <section class="booking-area" id="booking">
+        <div class="container">
+          <div class="booking">
+            <div class="tabs">
+              <a href="#"> 航班</a>
+              <a href="#"> 購票/訂位</a>
+              <a href="#"> 加值服務</a>
+              <a href="#"> 會員服務</a>
+            </div>
+
+            <form class="booking-form">
+              <div class="field">
+                <label for="trip">航班類型</label>
+                <select id="trip">
+                  <option>來回</option>
+                  <option>單程</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="from">出發地</label>
+                <select id="from">
+                  <option>台北（桃園）</option>
+                  <option>台中</option>
+                  <option>高雄</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="to">目的地</label>
+                <select id="to">
+                  <option>請選擇目的地</option>
+                  <option>東京</option>
+                  <option>大阪</option>
+                  <option>沖繩</option>
+                  <option>首爾</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="depart">出發 / 回程日期</label>
+                <input type="date" id="depart" />
+              </div>
+
+              <div class="field">
+                <label for="return">回程日期</label>
+                <input type="date" id="return" />
+              </div>
+
+              <div class="field">
+                <label for="people">乘客人數</label>
+                <select id="people">
+                  <option>成人 1 人</option>
+                  <option>成人 2 人</option>
+                  <option>成人 3 人</option>
+                  <option>成人 4 人</option>
+                </select>
+              </div>
+
+              <button class="search-button" type="button">搜尋航班</button>
+            </form>
+
+            <div class="booking-bottom">♧ 加入會員享優惠</div>
+          </div>
+
+          <div class="quick-links">
+            <a href="#" class="quick-item">
+              <div class="quick-icon">▣</div>
+              管理訂單
+            </a>
+            <a href="#" class="quick-item">
+              <div class="quick-icon">⚒</div>
+              自助報到
+            </a>
+            <a href="#" class="quick-item">
+              <div class="quick-icon">▤</div>
+              航班動態
+            </a>
+            <a href="#" class="quick-item">
+              <div class="quick-icon">✉</div>
+              免稅品預購
+            </a>
+            <a href="#" class="quick-item">
+              <div class="quick-icon">ⓘ</div>
+              常見問題
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
